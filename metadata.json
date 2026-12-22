@@ -1,0 +1,6 @@
+{
+  "name": "Stanley's App",
+  "description": "A calm personal workspace for daily tasks, notes, focus sessions, habits, and bookmarks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
